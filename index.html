@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <h1>Prompt Library</h1>
+      <p>Save and manage your best prompts.</p>
+    </header>
+
+    <section class="panel form-panel" aria-label="Add prompt">
+      <form id="prompt-form" autocomplete="off">
+        <label for="prompt-title">Prompt Title</label>
+        <input
+          id="prompt-title"
+          name="title"
+          type="text"
+          placeholder="e.g., API refactor assistant"
+          required
+        />
+
+        <label for="prompt-content">Prompt Content</label>
+        <textarea
+          id="prompt-content"
+          name="content"
+          rows="6"
+          placeholder="Write your prompt here..."
+          required
+        ></textarea>
+
+        <button type="submit">Save Prompt</button>
+      </form>
+    </section>
+
+    <section class="panel" aria-label="Saved prompts">
+      <h2>Saved Prompts</h2>
+      <div id="prompts-container" class="prompts-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
